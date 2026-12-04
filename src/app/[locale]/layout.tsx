@@ -4,9 +4,9 @@ import { notFound } from 'next/navigation';
 import { isLocaleSlug, SUPPORTED_LOCALES } from '@src/i18n/locales';
 
 interface ILocaleLayoutProps extends PropsWithChildren {
-  params: {
+  params: Promise<{
     locale: string;
-  };
+  }>;
 }
 
 export function generateStaticParams() {
@@ -17,7 +17,9 @@ const LocaleLayout: React.FC<ILocaleLayoutProps> = async ({
   children,
   params,
 }) => {
-  if (!isLocaleSlug(params.locale)) {
+  const { locale } = await params;
+
+  if (!isLocaleSlug(locale)) {
     notFound();
   }
 

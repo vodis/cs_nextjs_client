@@ -15,8 +15,8 @@ interface IProvidersProps extends React.PropsWithChildren {
 }
 
 const Providers = ({ children, preloadedState }: IProvidersProps) => {
-  const storeRef = useRef<ReturnType<typeof createStore>>();
-  const queryClientRef = useRef<ReturnType<typeof queryClient>>();
+  const storeRef = useRef<ReturnType<typeof createStore>>(undefined);
+  const queryClientRef = useRef<ReturnType<typeof queryClient>>(undefined);
 
   if (!storeRef.current) {
     storeRef.current = createStore(preloadedState);
