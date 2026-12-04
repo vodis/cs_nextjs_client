@@ -22,7 +22,7 @@ const nextConfig = {
       },
       // Load packages
       {
-        test: /@?(vodis).*\.(ts|js)x?$/,
+        test: /node_modules[\\/]@vodis[\\/].*\.(ts|js)x?$/,
         use: [options.defaultLoaders.babel],
       },
     );
