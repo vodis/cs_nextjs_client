@@ -10,17 +10,19 @@ import {
 import { buildLocalizedMetadata } from '@src/i18n/routes';
 
 interface ILocalizedPageProps {
-  params: {
+  params: Promise<{
     locale: LocaleSlug;
-  };
+  }>;
 }
 
-export function generateMetadata({
+export async function generateMetadata({
   params,
 }: ILocalizedPageProps): Promise<Metadata> {
+  const { locale } = await params;
+
   return buildLocalizedMetadata(
     '/ai',
-    isLocaleSlug(params.locale) ? params.locale : DEFAULT_LOCALE,
+    isLocaleSlug(locale) ? locale : DEFAULT_LOCALE,
   );
 }
 
