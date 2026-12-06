@@ -21,17 +21,17 @@
     "@tanstack/react-query": "^5.108.4",
     "@tanstack/react-query-devtools": "^5.108.4",
     "@types/node": "^20.19.43",
-    "@types/react": "^18.3.32",
-    "@types/react-dom": "^18.3.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "@vodis/cs-foundation": "0.2.1",
     "axios": "^1.22.0",
     "clsx": "^2.1.1",
     "formik": "^2.4.9",
     "js-cookie": "^3.0.8",
     "lodash": "^4.18.1",
-    "next": "^13.5.11",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
+    "next": "^15.5.29",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "react-dropzone": "^14.4.1",
     "react-ga4": "^3.0.1",
     "react-redux": "^9.3.1",
@@ -44,15 +44,14 @@
     "@vodis/cs-ui": "0.2.0"
   },
   "devDependencies": {
-    "@next/eslint-plugin-next": "^13.5.11",
-    "@rushstack/eslint-config": "^3.7.1",
+    "@next/eslint-plugin-next": "^15.5.29",
     "@svgr/webpack": "^8.1.0",
     "@types/js-cookie": "^3.0.6",
     "@types/lodash": "^4.17.28",
     "@types/webpack-env": "^1.18.8",
     "autoprefixer": "^10.7.1",
     "eslint": "^8.57.1",
-    "eslint-config-next": "^13.5.11",
+    "eslint-config-next": "^15.5.29",
     "eslint-plugin-prettier": "^5.5.7",
     "husky": "^9.1.7",
     "lint-staged": "^15.5.2",
@@ -76,8 +75,9 @@
   },
   "pnpm": {
     "overrides": {
-      "@microsoft/tsdoc-config>ajv": "^8.18.0",
-      "@typescript-eslint/typescript-estree>minimatch": "^9.0.6"
+      "@typescript-eslint/typescript-estree@6>minimatch": "11.0.10",
+      "file-entry-cache@6.0.1>flat-cache": "4.0.1",
+      "next@15>postcss": "8.5.34"
     }
   }
 }

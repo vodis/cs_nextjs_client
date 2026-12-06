@@ -59,7 +59,7 @@ const neueHaasGrot = localFont({
 });
 
 const RootLayout: React.FC<PropsWithChildren> = async ({ children }) => {
-  const localeHeader = headers().get('x-cs-locale') ?? DEFAULT_LOCALE;
+  const localeHeader = (await headers()).get('x-cs-locale') ?? DEFAULT_LOCALE;
   const locale = isLocaleSlug(localeHeader) ? localeHeader : DEFAULT_LOCALE;
   const preloadedState = {
     i18n: await getServerI18nState(locale),
