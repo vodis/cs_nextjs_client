@@ -11,6 +11,12 @@ Rules for AI agents working in this repository:
   pull requests. Do not rely on SSH remotes for publication because host SSH
   keys may be read-only.
 
+## Pull request descriptions
+
+Complete the applicable sections of the
+[pull request template](.github/pull_request_template.md). Follow the
+[central documentation policy](https://github.com/vodis/cs_orchestrator/blob/main/docs/development/AGENTS_GUIDE.md#15-document-maintenance-rule).
+
 ## Shared asset SDK and ownership
 
 This marketing app owns public content and display. Consume backend metadata for
